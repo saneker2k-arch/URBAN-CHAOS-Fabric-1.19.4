@@ -35,3 +35,7 @@ Run `gradle build --no-daemon` from this directory. The mod JAR will be in `buil
 5. Add city NPCs, jobs, shops, money and property systems.
 
 This is an early development scaffold, not a finished full-scale mod. The first vehicle visuals are intentionally temporary.
+
+
+### Current prototype note
+The car is placed with the **Car** item by using it on a block. It is intentionally a regular item rather than Minecraft SpawnEggItem: in 1.19.4, SpawnEggItem only supports MobEntity types, while this vehicle is a custom Entity.
