@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "urbanchaos",
+  "version": "${version}",
+  "name": "URBAN CHAOS",
+  "description": "A modern urban life and vehicle expansion for Minecraft 1.19.4.",
+  "authors": [
+    "Urban Chaos Team"
+  ],
+  "contact": {},
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.urbanchaos.UrbanChaos"
+    ],
+    "client": [
+      "com.urbanchaos.client.UrbanChaosClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.14.21",
+    "minecraft": "~1.19.4",
+    "java": ">=17",
+    "fabric-api": "*"
+  }
+}
